@@ -2,6 +2,8 @@
 
 Polyphonic virtual analog synthesizer with a three-headed serpent in a cave as its interface: three oscillators per voice – the heads – morph from sine to pulse and sync, ring- and FM-modulate each other, with up to 16 unison voices each. Two filters per voice with nine types, sub, noise and feedback. SEVER cuts a head off but lets it keep modulating, REGROW grows a new one with a new sound. INIT plus 150 factory presets in six banks.
 
+<img src="docs/screenshot.png" alt="Hydra plugin window" width="720">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/hydra/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 instrument support or the Standalone x64 executable; Built with C++20 & JUCE.
 
 ## Download
